@@ -1,0 +1,546 @@
+age,weight,gender,eating_habit,activity_level,last_vet_visit_days,health_status
+5,30,Male,Overeating,Low,180,Needs Vet Checkup
+3,12,Female,Normal,Active,30,Healthy
+13,25,Male,Normal,Moderate,90,Healthy
+2,8,Female,Under-eating,Low,200,Needs Vet Checkup
+7,24,Male,Overeating,Low,150,Needs Vet Checkup
+4,24,Female,Normal,Active,20,Healthy
+1,4,Female,Under-eating,Moderate,60,Healthy
+12,35,Male,Overeating,Low,300,Needs Vet Checkup
+5,15,Female,Normal,Moderate,40,Healthy
+8,32,Male,Overeating,Low,250,Needs Vet Checkup
+3,10,Female,Normal,Active,15,Healthy
+6,24,Male,Normal,Moderate,90,Healthy
+2,22,Female,Normal,Active,10,Healthy
+4,6,Male,Under-eating,Low,180,Needs Vet Checkup
+13,34,Female,Overeating,Low,220,Needs Vet Checkup
+2,14,Male,Normal,Active,25,Healthy
+5,28,Female,Normal,Moderate,70,Healthy
+1,7,Female,Under-eating,Low,150,Needs Vet Checkup
+8,24,Male,Overeating,Low,270,Needs Vet Checkup
+3,20,Female,Normal,Moderate,30,Healthy
+6,5,Female,Under-eating,Low,200,Needs Vet Checkup
+4,32,Male,Overeating,Low,190,Needs Vet Checkup
+7,15,Female,Normal,Moderate,60,Healthy
+3,24,Male,Normal,Active,20,Healthy
+5,9,Female,Under-eating,Low,180,Needs Vet Checkup
+2,24,Male,Normal,Moderate,50,Healthy
+12,27,Female,Overeating,Low,240,Needs Vet Checkup
+18,4,Male,Normal,Moderate,40,Healthy
+8,33,Female,Overeating,Low,260,Needs Vet Checkup
+13,13,Female,Normal,Active,15,Healthy
+4,26,Male,Normal,Moderate,80,Healthy
+6,11,Female,Under-eating,Low,210,Needs Vet Checkup
+3,24,Male,Overeating,Low,170,Needs Vet Checkup
+14,23,Female,Normal,Moderate,30,Healthy
+17,5,Male,Under-eating,Moderate,70,Healthy
+9,36,Female,Overeating,Low,300,Needs Vet Checkup
+4,15,Male,Normal,Active,20,Healthy
+7,29,Female,Normal,Moderate,90,Healthy
+2,8,Female,Under-eating,Low,160,Needs Vet Checkup
+5,24,Male,Overeating,Low,200,Needs Vet Checkup
+3,21,Female,Normal,Active,25,Healthy
+1,4,Female,Normal,Moderate,50,Healthy
+14,31,Male,Overeating,Low,230,Needs Vet Checkup
+5,14,Female,Normal,Moderate,60,Healthy
+4,25,Male,Normal,Active,30,Healthy
+16,9,Female,Under-eating,Low,170,Needs Vet Checkup
+7,24,Male,Overeating,Low,240,Needs Vet Checkup
+2,22,Female,Normal,Moderate,20,Healthy
+6,6,Female,Under-eating,Low,190,Needs Vet Checkup
+5,30,Male,Overeating,Low,180,Needs Vet Checkup
+14,12,Female,Normal,Active,30,Healthy
+12,25,Male,Normal,Moderate,90,Healthy
+2,8,Female,Under-eating,Low,200,Needs Vet Checkup
+7,24,Male,Overeating,Low,150,Needs Vet Checkup
+4,24,Female,Normal,Active,20,Healthy
+12,4,Female,Under-eating,Moderate,60,Healthy
+9,35,Male,Overeating,Low,300,Needs Vet Checkup
+5,15,Female,Normal,Moderate,40,Healthy
+8,32,Male,Overeating,Low,250,Needs Vet Checkup
+3,10,Female,Normal,Active,15,Healthy
+12,24,Male,Normal,Moderate,90,Healthy
+2,22,Female,Normal,Active,10,Healthy
+11,6,Male,Under-eating,Low,180,Needs Vet Checkup
+7,34,Female,Overeating,Low,220,Needs Vet Checkup
+2,14,Male,Normal,Active,25,Healthy
+5,28,Female,Normal,Moderate,70,Healthy
+1,7,Female,Under-eating,Low,150,Needs Vet Checkup
+8,24,Male,Overeating,Low,270,Needs Vet Checkup
+3,20,Female,Normal,Moderate,30,Healthy
+6,5,Female,Under-eating,Low,200,Needs Vet Checkup
+4,32,Male,Overeating,Low,190,Needs Vet Checkup
+7,15,Female,Normal,Moderate,60,Healthy
+3,24,Male,Normal,Active,20,Healthy
+5,9,Female,Under-eating,Low,180,Needs Vet Checkup
+2,24,Male,Normal,Moderate,50,Healthy
+14,27,Female,Overeating,Low,240,Needs Vet Checkup
+3,4,Male,Normal,Moderate,40,Healthy
+8,33,Female,Overeating,Low,260,Needs Vet Checkup
+15,13,Female,Normal,Active,15,Healthy
+4,26,Male,Normal,Moderate,80,Healthy
+6,11,Female,Under-eating,Low,210,Needs Vet Checkup
+11,24,Male,Overeating,Low,170,Needs Vet Checkup
+5,23,Female,Normal,Moderate,30,Healthy
+2,5,Male,Under-eating,Moderate,70,Healthy
+12,36,Female,Overeating,Low,300,Needs Vet Checkup
+4,15,Male,Normal,Active,20,Healthy
+11,29,Female,Normal,Moderate,90,Healthy
+2,8,Female,Under-eating,Low,160,Needs Vet Checkup
+5,24,Male,Overeating,Low,200,Needs Vet Checkup
+12,21,Female,Normal,Active,25,Healthy
+1,4,Female,Normal,Moderate,50,Healthy
+6,31,Male,Overeating,Low,230,Needs Vet Checkup
+14,14,Female,Normal,Moderate,60,Healthy
+13,25,Male,Normal,Active,30,Healthy
+16,9,Female,Under-eating,Low,170,Needs Vet Checkup
+1,15,Male,Overeating,Low,17,Needs Vet Checkup
+1,6,Male,Normal,Low,289,Needs Vet Checkup
+5,18,Male,Under-eating,Active,121,Healthy
+8,15,Female,Normal,Moderate,39,Healthy
+4,18,Female,Overeating,Active,193,Needs Vet Checkup
+7,16,Male,Under-eating,Moderate,174,Needs Vet Checkup
+2,30,Female,Overeating,Active,283,Needs Vet Checkup
+8,10,Male,Under-eating,Moderate,95,Healthy
+1,10,Female,Normal,Moderate,124,Healthy
+4,8,Female,Overeating,Low,175,Needs Vet Checkup
+15,15,Male,Normal,Active,236,Needs Vet Checkup
+9,17,Male,Normal,Moderate,124,Needs Vet Checkup
+4,36,Female,Under-eating,Moderate,111,Healthy
+8,9,Female,Overeating,Active,341,Needs Vet Checkup
+9,40,Male,Under-eating,Moderate,69,Healthy
+6,24,Female,Overeating,Active,228,Needs Vet Checkup
+8,34,Female,Under-eating,Active,272,Needs Vet Checkup
+15,4,Male,Normal,Moderate,29,Healthy
+1,15,Female,Normal,Moderate,248,Needs Vet Checkup
+5,37,Male,Normal,Low,318,Needs Vet Checkup
+8,5,Male,Normal,Low,283,Needs Vet Checkup
+7,5,Female,Under-eating,Active,122,Healthy
+2,18,Female,Normal,Low,108,Needs Vet Checkup
+2,15,Female,Normal,Active,263,Needs Vet Checkup
+12,4,Female,Overeating,Low,131,Needs Vet Checkup
+6,24,Female,Overeating,Low,53,Needs Vet Checkup
+5,20,Male,Normal,Low,143,Needs Vet Checkup
+9,5,Female,Overeating,Moderate,20,Needs Vet Checkup
+10,5,Female,Under-eating,Low,108,Healthy
+5,24,Male,Under-eating,Low,169,Healthy
+9,24,Male,Under-eating,Active,361,Needs Vet Checkup
+15,15,Male,Under-eating,Low,295,Needs Vet Checkup
+3,19,Female,Normal,Active,239,Needs Vet Checkup
+4,33,Male,Overeating,Active,102,Healthy
+6,19,Male,Normal,Moderate,336,Needs Vet Checkup
+12,5,Female,Normal,Moderate,344,Needs Vet Checkup
+10,14,Female,Overeating,Low,124,Needs Vet Checkup
+7,5,Female,Under-eating,Moderate,309,Needs Vet Checkup
+1,17,Male,Normal,Active,21,Healthy
+6,6,Male,Under-eating,Active,307,Needs Vet Checkup
+1,29,Male,Normal,Moderate,276,Needs Vet Checkup
+7,24,Male,Normal,Active,359,Needs Vet Checkup
+11,8,Female,Overeating,Moderate,139,Healthy
+2,16,Female,Under-eating,Moderate,312,Needs Vet Checkup
+7,15,Male,Normal,Moderate,285,Needs Vet Checkup
+8,13,Female,Overeating,Active,195,Needs Vet Checkup
+9,26,Male,Normal,Low,323,Needs Vet Checkup
+3,6,Male,Under-eating,Active,326,Needs Vet Checkup
+1,9,Female,Overeating,Low,113,Needs Vet Checkup
+3,13,Male,Normal,Low,46,Needs Vet Checkup
+8,32,Female,Normal,Moderate,53,Healthy
+4,24,Male,Under-eating,Active,256,Needs Vet Checkup
+10,40,Male,Normal,Low,120,Needs Vet Checkup
+6,16,Male,Normal,Active,104,Needs Vet Checkup
+3,30,Male,Under-eating,Low,356,Needs Vet Checkup
+9,25,Female,Overeating,Moderate,66,Healthy
+5,24,Female,Under-eating,Low,288,Needs Vet Checkup
+3,33,Male,Normal,Low,289,Needs Vet Checkup
+1,9,Female,Under-eating,Low,324,Needs Vet Checkup
+5,24,Male,Normal,Low,99,Healthy
+2,21,Female,Under-eating,Low,199,Needs Vet Checkup
+7,7,Male,Normal,Active,334,Needs Vet Checkup
+5,6,Female,Overeating,Moderate,258,Needs Vet Checkup
+4,6,Male,Under-eating,Low,177,Healthy
+5,33,Female,Under-eating,Moderate,16,Needs Vet Checkup
+3,14,Female,Normal,Low,295,Needs Vet Checkup
+3,15,Female,Overeating,Active,68,Needs Vet Checkup
+2,24,Female,Overeating,Low,219,Needs Vet Checkup
+10,12,Female,Normal,Low,66,Healthy
+19,6,Male,Normal,Low,191,Needs Vet Checkup
+5,14,Female,Under-eating,Active,11,Healthy
+5,24,Male,Under-eating,Moderate,61,Needs Vet Checkup
+13,9,Female,Normal,Active,305,Needs Vet Checkup
+9,12,Male,Normal,Moderate,347,Needs Vet Checkup
+10,28,Male,Under-eating,Moderate,163,Healthy
+16,8,Male,Overeating,Active,68,Healthy
+1,20,Female,Under-eating,Active,69,Healthy
+5,14,Male,Under-eating,Moderate,342,Needs Vet Checkup
+10,29,Male,Normal,Low,323,Needs Vet Checkup
+7,31,Female,Normal,Active,348,Needs Vet Checkup
+7,4,Male,Under-eating,Moderate,167,Healthy
+8,11,Male,Normal,Moderate,39,Healthy
+7,6,Female,Overeating,Active,168,Needs Vet Checkup
+6,15,Male,Under-eating,Active,58,Needs Vet Checkup
+2,21,Male,Normal,Moderate,312,Needs Vet Checkup
+5,25,Female,Normal,Active,113,Healthy
+8,12,Male,Normal,Low,298,Needs Vet Checkup
+8,30,Female,Overeating,Active,51,Needs Vet Checkup
+9,7,Male,Overeating,Low,135,Needs Vet Checkup
+5,22,Female,Under-eating,Active,230,Needs Vet Checkup
+4,24,Male,Under-eating,Low,263,Needs Vet Checkup
+2,16,Female,Normal,Low,361,Needs Vet Checkup
+10,6,Female,Overeating,Active,316,Needs Vet Checkup
+9,4,Male,Overeating,Low,291,Needs Vet Checkup
+7,7,Male,Normal,Moderate,13,Healthy
+10,7,Male,Normal,Moderate,219,Needs Vet Checkup
+10,21,Female,Overeating,Low,206,Needs Vet Checkup
+10,6,Male,Normal,Low,50,Healthy
+11,24,Male,Normal,Active,324,Needs Vet Checkup
+3,17,Male,Overeating,Moderate,30,Healthy
+10,30,Female,Overeating,Active,252,Needs Vet Checkup
+7,6,Male,Under-eating,Low,76,Healthy
+3,15,Male,Overeating,Low,119,Needs Vet Checkup
+1,7,Male,Under-eating,Moderate,215,Needs Vet Checkup
+5,15,Male,Normal,Moderate,230,Needs Vet Checkup
+2,19,Female,Normal,Moderate,295,Needs Vet Checkup
+2,30,Female,Overeating,Low,22,Needs Vet Checkup
+10,26,Female,Overeating,Active,80,Needs Vet Checkup
+7,30,Female,Under-eating,Low,249,Needs Vet Checkup
+3,24,Male,Under-eating,Low,41,Healthy
+5,17,Female,Overeating,Moderate,181,Needs Vet Checkup
+15,9,Female,Normal,Active,296,Needs Vet Checkup
+9,14,Female,Overeating,Active,69,Healthy
+10,4,Female,Overeating,Active,346,Needs Vet Checkup
+3,21,Male,Normal,Moderate,146,Healthy
+3,8,Female,Overeating,Active,302,Needs Vet Checkup
+10,13,Female,Under-eating,Low,315,Needs Vet Checkup
+4,14,Male,Normal,Moderate,270,Needs Vet Checkup
+1,6,Male,Under-eating,Active,233,Needs Vet Checkup
+10,6,Male,Overeating,Low,11,Needs Vet Checkup
+3,6,Male,Overeating,Active,158,Healthy
+12,11,Male,Normal,Low,316,Needs Vet Checkup
+3,6,Male,Normal,Moderate,40,Healthy
+5,15,Male,Under-eating,Moderate,330,Needs Vet Checkup
+6,34,Female,Overeating,Moderate,171,Healthy
+3,31,Female,Overeating,Moderate,114,Healthy
+7,40,Female,Normal,Moderate,26,Needs Vet Checkup
+7,24,Male,Normal,Active,85,Healthy
+8,11,Female,Overeating,Active,150,Healthy
+2,10,Female,Overeating,Active,101,Healthy
+11,35,Male,Overeating,Active,192,Needs Vet Checkup
+6,14,Male,Normal,Active,116,Healthy
+1,30,Male,Normal,Low,129,Healthy
+4,38,Male,Normal,Active,350,Needs Vet Checkup
+3,7,Male,Under-eating,Low,143,Healthy
+9,28,Female,Under-eating,Active,350,Needs Vet Checkup
+2,25,Female,Normal,Moderate,204,Needs Vet Checkup
+9,37,Male,Overeating,Low,156,Needs Vet Checkup
+2,6,Male,Normal,Active,226,Needs Vet Checkup
+2,4,Male,Under-eating,Low,66,Healthy
+4,33,Female,Normal,Active,51,Healthy
+9,37,Male,Overeating,Active,35,Needs Vet Checkup
+2,6,Female,Normal,Active,339,Needs Vet Checkup
+5,15,Male,Under-eating,Low,180,Needs Vet Checkup
+2,6,Male,Under-eating,Low,139,Healthy
+11,5,Female,Normal,Active,209,Needs Vet Checkup
+10,40,Male,Overeating,Low,321,Needs Vet Checkup
+4,24,Female,Overeating,Low,310,Needs Vet Checkup
+1,21,Male,Normal,Active,339,Needs Vet Checkup
+10,17,Female,Normal,Moderate,356,Needs Vet Checkup
+1,17,Male,Under-eating,Active,98,Needs Vet Checkup
+6,33,Male,Under-eating,Low,266,Needs Vet Checkup
+12,5,Female,Normal,Active,184,Needs Vet Checkup
+9,30,Female,Overeating,Active,135,Healthy
+10,26,Female,Normal,Active,125,Healthy
+5,15,Male,Normal,Low,242,Needs Vet Checkup
+11,21,Male,Under-eating,Active,101,Healthy
+1,8,Female,Under-eating,Low,220,Needs Vet Checkup
+4,28,Male,Under-eating,Moderate,284,Needs Vet Checkup
+11,15,Male,Normal,Low,239,Needs Vet Checkup
+8,5,Male,Normal,Low,177,Healthy
+3,33,Female,Under-eating,Moderate,252,Needs Vet Checkup
+3,29,Female,Under-eating,Moderate,159,Healthy
+7,6,Male,Under-eating,Moderate,134,Healthy
+7,15,Female,Overeating,Active,293,Needs Vet Checkup
+2,14,Male,Overeating,Low,342,Needs Vet Checkup
+1,11,Female,Under-eating,Moderate,52,Healthy
+12,12,Male,Overeating,Low,98,Needs Vet Checkup
+1,16,Male,Overeating,Moderate,53,Needs Vet Checkup
+10,23,Male,Normal,Low,286,Needs Vet Checkup
+4,25,Male,Overeating,Active,103,Healthy
+2,13,Male,Normal,Active,288,Needs Vet Checkup
+2,15,Female,Overeating,Active,155,Healthy
+9,6,Female,Normal,Low,284,Needs Vet Checkup
+6,7,Female,Normal,Active,190,Needs Vet Checkup
+3,15,Female,Overeating,Low,64,Needs Vet Checkup
+1,25,Male,Normal,Active,149,Needs Vet Checkup
+8,40,Male,Normal,Active,43,Needs Vet Checkup
+10,30,Male,Normal,Low,40,Healthy
+9,15,Male,Normal,Moderate,68,Needs Vet Checkup
+10,15,Male,Under-eating,Moderate,245,Needs Vet Checkup
+14,21,Female,Overeating,Low,301,Needs Vet Checkup
+2,16,Male,Normal,Low,122,Healthy
+10,7,Male,Overeating,Active,316,Needs Vet Checkup
+9,15,Male,Normal,Moderate,236,Needs Vet Checkup
+9,39,Female,Normal,Moderate,135,Needs Vet Checkup
+10,15,Female,Normal,Low,316,Needs Vet Checkup
+5,15,Female,Under-eating,Low,44,Healthy
+2,6,Female,Under-eating,Active,212,Needs Vet Checkup
+7,6,Female,Overeating,Moderate,156,Needs Vet Checkup
+3,8,Female,Under-eating,Active,168,Healthy
+10,6,Male,Under-eating,Active,254,Needs Vet Checkup
+5,24,Male,Normal,Moderate,113,Needs Vet Checkup
+7,30,Female,Overeating,Active,341,Needs Vet Checkup
+3,15,Male,Overeating,Moderate,365,Needs Vet Checkup
+6,12,Male,Overeating,Low,148,Needs Vet Checkup
+11,24,Male,Under-eating,Moderate,100,Healthy
+5,15,Female,Under-eating,Moderate,173,Healthy
+5,5,Female,Normal,Active,171,Needs Vet Checkup
+6,24,Male,Normal,Low,227,Needs Vet Checkup
+6,9,Female,Overeating,Low,144,Needs Vet Checkup
+4,31,Male,Normal,Active,229,Needs Vet Checkup
+7,25,Female,Normal,Low,58,Needs Vet Checkup
+7,6,Female,Overeating,Moderate,214,Needs Vet Checkup
+2,15,Female,Normal,Low,209,Needs Vet Checkup
+2,15,Male,Normal,Active,263,Needs Vet Checkup
+8,15,Female,Normal,Moderate,339,Needs Vet Checkup
+2,4,Male,Overeating,Active,182,Needs Vet Checkup
+2,13,Male,Normal,Low,27,Healthy
+8,18,Male,Under-eating,Low,346,Needs Vet Checkup
+3,22,Female,Normal,Active,37,Healthy
+6,30,Male,Overeating,Moderate,73,Needs Vet Checkup
+9,29,Male,Normal,Moderate,99,Needs Vet Checkup
+12,6,Female,Normal,Low,198,Needs Vet Checkup
+4,19,Male,Normal,Low,46,Healthy
+9,12,Male,Normal,Moderate,308,Needs Vet Checkup
+4,6,Male,Normal,Active,268,Needs Vet Checkup
+4,30,Female,Normal,Low,54,Healthy
+8,5,Female,Overeating,Active,31,Healthy
+1,15,Female,Under-eating,Active,10,Healthy
+1,4,Male,Under-eating,Low,188,Needs Vet Checkup
+10,34,Male,Under-eating,Moderate,169,Healthy
+7,28,Male,Overeating,Low,256,Needs Vet Checkup
+9,16,Male,Overeating,Low,194,Needs Vet Checkup
+5,30,Female,Under-eating,Moderate,110,Healthy
+8,30,Male,Overeating,Active,75,Healthy
+2,4,Female,Overeating,Active,138,Needs Vet Checkup
+2,6,Female,Under-eating,Moderate,260,Needs Vet Checkup
+9,10,Male,Under-eating,Active,348,Needs Vet Checkup
+8,14,Female,Overeating,Active,238,Needs Vet Checkup
+14,15,Female,Overeating,Low,192,Needs Vet Checkup
+14,30,Male,Normal,Active,235,Needs Vet Checkup
+3,6,Female,Overeating,Low,140,Needs Vet Checkup
+4,30,Female,Overeating,Moderate,88,Healthy
+3,17,Male,Normal,Low,132,Healthy
+10,17,Female,Overeating,Low,129,Needs Vet Checkup
+10,12,Male,Normal,Moderate,21,Needs Vet Checkup
+4,9,Male,Normal,Active,59,Healthy
+3,11,Female,Under-eating,Low,47,Healthy
+16,7,Female,Under-eating,Moderate,343,Needs Vet Checkup
+3,24,Male,Under-eating,Low,72,Needs Vet Checkup
+7,22,Female,Normal,Moderate,349,Needs Vet Checkup
+5,24,Male,Overeating,Low,167,Needs Vet Checkup
+7,17,Female,Overeating,Low,252,Needs Vet Checkup
+2,4,Male,Normal,Low,349,Needs Vet Checkup
+3,6,Female,Overeating,Active,60,Healthy
+6,6,Male,Overeating,Active,209,Needs Vet Checkup
+3,22,Female,Under-eating,Active,191,Needs Vet Checkup
+11,35,Female,Under-eating,Moderate,223,Needs Vet Checkup
+3,26,Male,Overeating,Moderate,240,Needs Vet Checkup
+7,23,Female,Overeating,Active,331,Needs Vet Checkup
+8,15,Male,Under-eating,Active,50,Healthy
+4,36,Male,Overeating,Active,32,Healthy
+6,6,Female,Under-eating,Low,124,Healthy
+11,10,Male,Overeating,Moderate,115,Healthy
+7,12,Male,Overeating,Moderate,234,Needs Vet Checkup
+7,11,Male,Overeating,Moderate,257,Needs Vet Checkup
+3,10,Male,Normal,Active,336,Needs Vet Checkup
+10,23,Female,Normal,Low,345,Needs Vet Checkup
+12,40,Male,Overeating,Moderate,207,Needs Vet Checkup
+5,14,Male,Under-eating,Moderate,42,Healthy
+8,33,Male,Normal,Moderate,223,Needs Vet Checkup
+1,15,Female,Normal,Active,323,Needs Vet Checkup
+2,24,Female,Overeating,Active,78,Needs Vet Checkup
+9,16,Male,Under-eating,Low,204,Needs Vet Checkup
+10,6,Male,Normal,Low,128,Healthy
+7,6,Female,Normal,Low,257,Needs Vet Checkup
+20,5,Female,Overeating,Low,254,Needs Vet Checkup
+5,15,Male,Normal,Low,49,Healthy
+9,15,Female,Normal,Moderate,266,Needs Vet Checkup
+10,39,Male,Normal,Low,296,Needs Vet Checkup
+9,17,Female,Under-eating,Low,202,Needs Vet Checkup
+7,20,Male,Overeating,Active,254,Needs Vet Checkup
+2,15,Male,Overeating,Low,163,Needs Vet Checkup
+4,9,Male,Under-eating,Low,169,Needs Vet Checkup
+12,6,Female,Under-eating,Active,285,Needs Vet Checkup
+1,17,Female,Normal,Active,164,Healthy
+5,20,Female,Under-eating,Moderate,105,Healthy
+4,22,Male,Overeating,Active,338,Needs Vet Checkup
+1,24,Female,Overeating,Active,354,Needs Vet Checkup
+2,7,Female,Overeating,Low,239,Needs Vet Checkup
+1,27,Male,Normal,Low,138,Healthy
+8,26,Female,Normal,Low,287,Needs Vet Checkup
+7,18,Male,Overeating,Moderate,187,Needs Vet Checkup
+9,24,Male,Under-eating,Moderate,177,Healthy
+7,6,Male,Normal,Active,211,Needs Vet Checkup
+2,5,Female,Normal,Low,111,Healthy
+9,6,Female,Normal,Active,315,Needs Vet Checkup
+3,16,Female,Under-eating,Active,67,Healthy
+10,16,Female,Under-eating,Moderate,298,Needs Vet Checkup
+11,11,Female,Overeating,Low,48,Needs Vet Checkup
+3,6,Female,Under-eating,Moderate,30,Healthy
+2,8,Male,Overeating,Active,302,Needs Vet Checkup
+10,10,Male,Under-eating,Active,278,Needs Vet Checkup
+13,15,Male,Under-eating,Active,229,Needs Vet Checkup
+5,6,Female,Overeating,Low,115,Needs Vet Checkup
+12,19,Male,Overeating,Moderate,140,Healthy
+12,6,Female,Normal,Moderate,268,Needs Vet Checkup
+11,5,Female,Normal,Moderate,94,Healthy
+8,22,Female,Normal,Active,28,Healthy
+10,24,Male,Under-eating,Moderate,64,Healthy
+9,30,Male,Under-eating,Moderate,220,Needs Vet Checkup
+13,19,Female,Under-eating,Low,326,Needs Vet Checkup
+5,17,Female,Overeating,Moderate,173,Needs Vet Checkup
+10,30,Female,Overeating,Moderate,147,Healthy
+8,5,Female,Normal,Moderate,338,Needs Vet Checkup
+3,15,Male,Normal,Active,335,Needs Vet Checkup
+7,22,Female,Overeating,Low,286,Needs Vet Checkup
+4,23,Male,Normal,Moderate,188,Needs Vet Checkup
+9,15,Female,Under-eating,Active,214,Needs Vet Checkup
+7,13,Female,Under-eating,Moderate,72,Healthy
+5,23,Female,Under-eating,Moderate,267,Needs Vet Checkup
+15,15,Female,Overeating,Active,61,Healthy
+5,16,Female,Normal,Moderate,76,Healthy
+5,23,Male,Normal,Low,206,Needs Vet Checkup
+4,34,Female,Under-eating,Moderate,103,Healthy
+8,17,Female,Under-eating,Active,133,Healthy
+3,30,Female,Normal,Low,91,Healthy
+3,29,Male,Under-eating,Moderate,302,Needs Vet Checkup
+4,22,Male,Under-eating,Moderate,313,Needs Vet Checkup
+2,38,Female,Under-eating,Moderate,54,Needs Vet Checkup
+5,14,Male,Under-eating,Active,154,Needs Vet Checkup
+7,22,Female,Overeating,Active,37,Healthy
+7,7,Male,Under-eating,Low,199,Needs Vet Checkup
+3,39,Female,Normal,Low,178,Healthy
+12,24,Female,Overeating,Low,254,Needs Vet Checkup
+10,17,Female,Normal,Low,274,Needs Vet Checkup
+6,17,Male,Overeating,Moderate,212,Needs Vet Checkup
+4,35,Female,Under-eating,Low,14,Healthy
+4,6,Female,Normal,Active,341,Needs Vet Checkup
+5,15,Female,Overeating,Active,22,Healthy
+6,28,Male,Under-eating,Active,70,Healthy
+12,15,Female,Normal,Low,278,Needs Vet Checkup
+1,15,Female,Under-eating,Moderate,155,Healthy
+11,40,Female,Under-eating,Active,136,Healthy
+7,13,Female,Normal,Active,253,Needs Vet Checkup
+7,21,Female,Normal,Moderate,306,Needs Vet Checkup
+1,14,Female,Under-eating,Active,46,Healthy
+2,6,Female,Overeating,Low,267,Needs Vet Checkup
+6,17,Male,Under-eating,Moderate,313,Needs Vet Checkup
+10,34,Male,Overeating,Moderate,106,Healthy
+20,6,Male,Overeating,Low,240,Needs Vet Checkup
+10,15,Male,Normal,Active,104,Needs Vet Checkup
+12,6,Male,Normal,Active,68,Healthy
+5,21,Female,Under-eating,Active,312,Needs Vet Checkup
+1,12,Male,Normal,Low,122,Healthy
+8,12,Male,Overeating,Active,352,Needs Vet Checkup
+6,15,Female,Overeating,Active,41,Needs Vet Checkup
+6,30,Male,Under-eating,Active,314,Needs Vet Checkup
+5,5,Male,Normal,Active,61,Needs Vet Checkup
+16,6,Male,Overeating,Active,325,Needs Vet Checkup
+3,14,Female,Under-eating,Low,282,Needs Vet Checkup
+1,25,Female,Normal,Active,350,Needs Vet Checkup
+10,6,Female,Overeating,Moderate,150,Healthy
+11,6,Female,Normal,Moderate,65,Healthy
+5,24,Male,Under-eating,Active,347,Needs Vet Checkup
+5,24,Female,Under-eating,Active,185,Needs Vet Checkup
+2,16,Male,Under-eating,Active,115,Needs Vet Checkup
+10,17,Male,Overeating,Moderate,39,Healthy
+1,13,Male,Under-eating,Moderate,162,Healthy
+10,18,Male,Normal,Low,107,Needs Vet Checkup
+7,34,Male,Under-eating,Moderate,231,Needs Vet Checkup
+9,11,Male,Normal,Low,331,Needs Vet Checkup
+10,6,Male,Normal,Active,55,Healthy
+2,5,Female,Normal,Moderate,142,Needs Vet Checkup
+8,5,Male,Normal,Low,88,Healthy
+9,38,Female,Normal,Low,273,Needs Vet Checkup
+5,36,Female,Under-eating,Active,19,Healthy
+12,24,Male,Normal,Moderate,295,Needs Vet Checkup
+4,32,Male,Normal,Low,60,Healthy
+7,24,Male,Normal,Active,119,Healthy
+12,24,Male,Overeating,Active,358,Needs Vet Checkup
+6,38,Female,Under-eating,Active,127,Healthy
+6,20,Female,Overeating,Low,164,Needs Vet Checkup
+2,14,Male,Normal,Moderate,138,Needs Vet Checkup
+6,25,Male,Under-eating,Low,19,Needs Vet Checkup
+10,29,Female,Overeating,Active,183,Needs Vet Checkup
+13,6,Female,Normal,Active,341,Needs Vet Checkup
+2,25,Male,Overeating,Moderate,38,Needs Vet Checkup
+4,20,Male,Under-eating,Low,23,Needs Vet Checkup
+4,18,Male,Under-eating,Low,184,Needs Vet Checkup
+13,30,Male,Under-eating,Low,119,Healthy
+10,18,Male,Overeating,Moderate,123,Needs Vet Checkup
+2,36,Female,Overeating,Active,341,Needs Vet Checkup
+5,28,Female,Normal,Active,159,Needs Vet Checkup
+6,38,Male,Under-eating,Low,292,Needs Vet Checkup
+12,15,Female,Overeating,Low,246,Needs Vet Checkup
+5,24,Male,Overeating,Active,219,Needs Vet Checkup
+6,13,Male,Under-eating,Active,361,Needs Vet Checkup
+12,22,Male,Overeating,Active,169,Healthy
+12,24,Male,Under-eating,Low,122,Healthy
+14,30,Male,Normal,Moderate,276,Needs Vet Checkup
+8,28,Male,Overeating,Low,21,Needs Vet Checkup
+8,6,Female,Overeating,Active,328,Needs Vet Checkup
+7,34,Male,Normal,Low,228,Needs Vet Checkup
+10,15,Male,Overeating,Moderate,294,Needs Vet Checkup
+6,8,Female,Normal,Low,326,Needs Vet Checkup
+3,22,Female,Normal,Moderate,274,Needs Vet Checkup
+12,10,Male,Overeating,Low,293,Needs Vet Checkup
+2,24,Male,Under-eating,Low,157,Healthy
+5,17.9,Male,Under-eating,Low,130,Needs Vet Checkup
+6,6.3,Female,Under-eating,Low,312,Needs Vet Checkup
+10,4.1,Male,Normal,Active,69,Needs Vet Checkup
+8,42.5,Male,Overeating,Active,99,Healthy
+15,12.7,Female,Under-eating,Moderate,255,Needs Vet Checkup
+10,24.1,Male,Overeating,Moderate,255,Healthy
+8,41.4,Male,Normal,Active,332,Healthy
+1,8.2,Female,Normal,Low,157,Needs Vet Checkup
+13,2.8,Male,Overeating,Low,121,Needs Vet Checkup
+2,35.4,Male,Normal,Low,54,Healthy
+16,3.2,Male,Under-eating,Active,290,Needs Vet Checkup
+1,4.2,Male,Overeating,Low,257,Needs Vet Checkup
+2,31.4,Male,Normal,Active,11,Healthy
+1,17,Female,Overeating,Active,44,Healthy
+7,36.7,Female,Normal,Low,142,Healthy
+8,16.4,Male,Normal,Moderate,307,Needs Vet Checkup
+4,8.9,Female,Overeating,Moderate,343,Needs Vet Checkup
+7,14.6,Female,Overeating,Low,166,Healthy
+20,2.4,Female,Overeating,Active,98,Needs Vet Checkup
+1,2.9,Female,Normal,Moderate,152,Needs Vet Checkup
+13,30.5,Male,Overeating,Low,362,Healthy
+3,35.7,Male,Overeating,Active,185,Healthy
+1,32.3,Male,Under-eating,Active,108,Needs Vet Checkup
+14,4.1,Male,Overeating,Active,13,Needs Vet Checkup
+16,4.4,Male,Normal,Active,167,Needs Vet Checkup
+4,5.9,Female,Normal,Low,235,Needs Vet Checkup
+11,21.2,Male,Overeating,Moderate,252,Healthy
+5,16.7,Female,Normal,Active,267,Needs Vet Checkup
+4,8.6,Male,Overeating,Moderate,66,Needs Vet Checkup
+4,14.3,Male,Overeating,Active,209,Needs Vet Checkup
+10,8.9,Male,Under-eating,Active,62,Healthy
+11,5.2,Female,Under-eating,Low,261,Needs Vet Checkup
+7,4.5,Male,Overeating,Active,176,Needs Vet Checkup
+2,13,Female,Overeating,Active,105,Healthy
+5,4.9,Female,Normal,Moderate,347,Needs Vet Checkup
+5,16.8,Female,Under-eating,Low,11,Needs Vet Checkup
+3,13.2,Male,Normal,Moderate,325,Needs Vet Checkup
+11,18.2,Female,Overeating,Moderate,346,Healthy
+6,9.1,Female,Normal,Active,306,Healthy
+8,16.3,Male,Overeating,Low,57,Needs Vet Checkup
+4,4.3,Male,Overeating,Low,114,Healthy
+13,2.2,Male,Under-eating,Moderate,295,Healthy
+13,32.9,Male,Normal,Low,261,Healthy
+1,9.4,Female,Normal,Moderate,294,Healthy
+12,6.9,Male,Overeating,Active,300,Needs Vet Checkup
+12,8.5,Male,Normal,Low,28,Needs Vet Checkup
+6,3.3,Male,Normal,Moderate,167,Healthy
+5,13.3,Female,Overeating,Low,358,Healthy
+1,15.2,Female,Overeating,Moderate,25,Healthy
+12,23.3,Female,Under-eating,Active,236,Needs Vet Checkup
